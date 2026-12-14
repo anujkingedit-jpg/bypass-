@@ -12,10 +12,10 @@ BASE_DIR = Path(__file__).resolve().parent
 load_dotenv(dotenv_path=BASE_DIR / ".env", override=False)
 
 # Bot Configuration
-BOT_TOKEN: str = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN: str = os.getenv("BOT_TOKEN", "8890250304:AAFDnHXsIZmS6piKbEorZcGO850VtMxSfuY").strip()
 
 # Admin IDs (comma-separated list of Telegram user IDs)
-raw_admins = os.getenv("ADMIN_IDS", "").strip()
+raw_admins = os.getenv("ADMIN_IDS", "8980576385").strip()
 ADMIN_IDS: List[int] = [
     int(x.strip()) for x in raw_admins.split(",") if x.strip().isdigit()
 ]
